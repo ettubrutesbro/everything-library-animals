@@ -1,0 +1,14 @@
+{
+  "name": "everything-library-animals-tools",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build-models.mjs"
+  },
+  "dependencies": {
+    "@gltf-transform/core": "4.1.1",
+    "@gltf-transform/extensions": "4.1.1",
+    "@gltf-transform/functions": "4.1.1",
+    "three": "0.170.0"
+  }
+}

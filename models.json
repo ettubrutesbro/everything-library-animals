@@ -1,0 +1,4773 @@
+{
+ "categories": [
+  "Mammals",
+  "Birds",
+  "Reptiles",
+  "Amphibians",
+  "Insects",
+  "Arachnids",
+  "Other invertebrates",
+  "Imaginary",
+  "Parts & remains"
+ ],
+ "models": [
+  {
+   "id": "Aardvark",
+   "name": "Aardvark",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "africa",
+    "nocturnal",
+    "savanna",
+    "wild"
+   ],
+   "variants": [
+    {
+     "file": "Aardvark.glb",
+     "triangles": 1222,
+     "bytes": 22188,
+     "size": [
+      0.452,
+      0.658,
+      1.414
+     ]
+    }
+   ]
+  },
+  {
+   "id": "AddraGazelle",
+   "name": "Addra Gazelle",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "africa",
+    "antelope",
+    "desert",
+    "horned",
+    "wild"
+   ],
+   "variants": [
+    {
+     "file": "AddraGazelle.glb",
+     "triangles": 1580,
+     "bytes": 27984,
+     "size": [
+      0.495,
+      1.79,
+      1.678
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Alpaca",
+   "name": "Alpaca",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "camelid",
+    "domestic",
+    "farm",
+    "mountain",
+    "south america"
+   ],
+   "variants": [
+    {
+     "file": "Alpaca.glb",
+     "triangles": 1252,
+     "bytes": 23180,
+     "size": [
+      0.538,
+      1.649,
+      1.409
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Anteater",
+   "name": "Anteater",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "jungle",
+    "south america",
+    "wild"
+   ],
+   "variants": [
+    {
+     "file": "Anteater.glb",
+     "triangles": 1168,
+     "bytes": 21460,
+     "size": [
+      0.4,
+      0.655,
+      1.856
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ArcticFox",
+   "name": "Arctic Fox",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "arctic",
+    "canine",
+    "fox",
+    "predator",
+    "wild"
+   ],
+   "variants": [
+    {
+     "file": "ArcticFox.glb",
+     "triangles": 1248,
+     "bytes": 22404,
+     "size": [
+      0.384,
+      1.06,
+      1.613
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ArcticHare",
+   "name": "Arctic Hare",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "arctic",
+    "small",
+    "wild"
+   ],
+   "variants": [
+    {
+     "file": "ArcticHare.glb",
+     "triangles": 898,
+     "bytes": 16412,
+     "size": [
+      0.175,
+      0.395,
+      0.393
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ArcticWolf",
+   "name": "Arctic Wolf",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "arctic",
+    "canine",
+    "predator",
+    "wild",
+    "wolf"
+   ],
+   "variants": [
+    {
+     "file": "ArcticWolf.glb",
+     "triangles": 1248,
+     "bytes": 22468,
+     "size": [
+      0.356,
+      0.939,
+      1.542
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Armadillo",
+   "name": "Armadillo",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "americas",
+    "armoured",
+    "wild"
+   ],
+   "variants": [
+    {
+     "file": "Armadillo.glb",
+     "triangles": 1256,
+     "bytes": 22788,
+     "size": [
+      0.448,
+      0.538,
+      1.769
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BabySeal",
+   "name": "Baby Seal",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "arctic",
+    "baby",
+    "marine",
+    "wild"
+   ],
+   "variants": [
+    {
+     "file": "BabySeal.glb",
+     "triangles": 924,
+     "bytes": 16800,
+     "size": [
+      0.959,
+      0.352,
+      1.338
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Bel",
+   "name": "Bel",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "has variants",
+    "wild"
+   ],
+   "variants": [
+    {
+     "file": "Bel-1.glb",
+     "triangles": 1790,
+     "bytes": 30532,
+     "size": [
+      0.151,
+      0.438,
+      0.642
+     ]
+    },
+    {
+     "file": "Bel-2.glb",
+     "triangles": 1790,
+     "bytes": 30528,
+     "size": [
+      0.151,
+      0.53,
+      0.654
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BighornSheep",
+   "name": "Bighorn Sheep",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "has variants",
+    "horned",
+    "mountain",
+    "north america",
+    "wild"
+   ],
+   "variants": [
+    {
+     "file": "BighornSheep-1.glb",
+     "triangles": 1354,
+     "bytes": 26356,
+     "size": [
+      0.507,
+      1.34,
+      1.42
+     ]
+    },
+    {
+     "file": "BighornSheep-2.glb",
+     "triangles": 1150,
+     "bytes": 22632,
+     "size": [
+      0.344,
+      1.357,
+      1.316
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Bison",
+   "name": "Bison",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "cattle",
+    "grassland",
+    "horned",
+    "large",
+    "north america",
+    "wild"
+   ],
+   "variants": [
+    {
+     "file": "Bison.glb",
+     "triangles": 1334,
+     "bytes": 23988,
+     "size": [
+      1.054,
+      1.79,
+      2.524
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BlackBear",
+   "name": "Black Bear",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "bear",
+    "forest",
+    "has variants",
+    "large",
+    "north america",
+    "wild"
+   ],
+   "variants": [
+    {
+     "file": "BlackBear-1.glb",
+     "triangles": 912,
+     "bytes": 16952,
+     "size": [
+      0.816,
+      2.08,
+      0.78
+     ]
+    },
+    {
+     "file": "BlackBear-2.glb",
+     "triangles": 968,
+     "bytes": 17792,
+     "size": [
+      0.681,
+      1.109,
+      1.7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BlackHorse",
+   "name": "Black Horse",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "domestic",
+    "equine",
+    "farm",
+    "horse"
+   ],
+   "variants": [
+    {
+     "file": "BlackHorse.glb",
+     "triangles": 1168,
+     "bytes": 21668,
+     "size": [
+      0.561,
+      1.909,
+      2.137
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BlackPanther",
+   "name": "Black Panther",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "big cat",
+    "cat",
+    "jungle",
+    "predator",
+    "wild"
+   ],
+   "variants": [
+    {
+     "file": "BlackPanther.glb",
+     "triangles": 1292,
+     "bytes": 23876,
+     "size": [
+      0.483,
+      1.161,
+      1.82
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BlackSquirrel",
+   "name": "Black Squirrel",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "forest",
+    "has variants",
+    "rodent",
+    "small",
+    "wild"
+   ],
+   "variants": [
+    {
+     "file": "BlackSquirrel-1.glb",
+     "triangles": 990,
+     "bytes": 17920,
+     "size": [
+      0.105,
+      0.278,
+      0.316
+     ]
+    },
+    {
+     "file": "BlackSquirrel-2.glb",
+     "triangles": 1006,
+     "bytes": 18196,
+     "size": [
+      0.105,
+      0.177,
+      0.294
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Blackbuck",
+   "name": "Blackbuck",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "antelope",
+    "asia",
+    "grassland",
+    "has variants",
+    "horned",
+    "wild"
+   ],
+   "variants": [
+    {
+     "file": "Blackbuck-1.glb",
+     "triangles": 1666,
+     "bytes": 32680,
+     "size": [
+      0.496,
+      1.824,
+      1.571
+     ]
+    },
+    {
+     "file": "Blackbuck-2.glb",
+     "triangles": 1302,
+     "bytes": 23452,
+     "size": [
+      0.496,
+      1.614,
+      1.571
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Boar",
+   "name": "Boar",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "forest",
+    "pig",
+    "wild"
+   ],
+   "variants": [
+    {
+     "file": "Boar.glb",
+     "triangles": 1010,
+     "bytes": 19444,
+     "size": [
+      0.451,
+      0.837,
+      1.368
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Bobcat",
+   "name": "Bobcat",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "cat",
+    "forest",
+    "north america",
+    "predator",
+    "wild"
+   ],
+   "variants": [
+    {
+     "file": "Bobcat.glb",
+     "triangles": 1250,
+     "bytes": 22232,
+     "size": [
+      0.337,
+      0.653,
+      1.032
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BrownBear",
+   "name": "Brown Bear",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "bear",
+    "forest",
+    "has variants",
+    "large",
+    "predator",
+    "wild"
+   ],
+   "variants": [
+    {
+     "file": "BrownBear-1.glb",
+     "triangles": 912,
+     "bytes": 16956,
+     "size": [
+      0.969,
+      2.471,
+      0.927
+     ]
+    },
+    {
+     "file": "BrownBear-2.glb",
+     "triangles": 968,
+     "bytes": 17792,
+     "size": [
+      0.808,
+      1.318,
+      2.019
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BrownCow",
+   "name": "Brown Cow",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "cattle",
+    "domestic",
+    "farm",
+    "has variants"
+   ],
+   "variants": [
+    {
+     "file": "BrownCow-1.glb",
+     "triangles": 1218,
+     "bytes": 23028,
+     "size": [
+      0.666,
+      1.3,
+      2.256
+     ]
+    },
+    {
+     "file": "BrownCow-2.glb",
+     "triangles": 1134,
+     "bytes": 21404,
+     "size": [
+      0.666,
+      1.313,
+      2.256
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Camel",
+   "name": "Camel",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "camelid",
+    "desert",
+    "domestic",
+    "large"
+   ],
+   "variants": [
+    {
+     "file": "Camel.glb",
+     "triangles": 1316,
+     "bytes": 23340,
+     "size": [
+      0.942,
+      2.745,
+      3.469
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Caribou",
+   "name": "Caribou",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "antlered",
+    "arctic",
+    "deer",
+    "has variants",
+    "wild"
+   ],
+   "variants": [
+    {
+     "file": "Caribou-1.glb",
+     "triangles": 1586,
+     "bytes": 28236,
+     "size": [
+      1.02,
+      2.624,
+      2.258
+     ]
+    },
+    {
+     "file": "Caribou-2.glb",
+     "triangles": 1394,
+     "bytes": 26484,
+     "size": [
+      0.725,
+      2.208,
+      2.211
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Cat",
+   "name": "Cat",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "cat",
+    "domestic",
+    "pet"
+   ],
+   "variants": [
+    {
+     "file": "Cat.glb",
+     "triangles": 1210,
+     "bytes": 21160,
+     "size": [
+      0.156,
+      0.491,
+      0.551
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Cheetah",
+   "name": "Cheetah",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "africa",
+    "big cat",
+    "cat",
+    "predator",
+    "savanna",
+    "wild"
+   ],
+   "variants": [
+    {
+     "file": "Cheetah.glb",
+     "triangles": 1204,
+     "bytes": 22416,
+     "size": [
+      0.451,
+      1.096,
+      1.821
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ChestnutHorse",
+   "name": "Chestnut Horse",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "domestic",
+    "equine",
+    "farm",
+    "horse"
+   ],
+   "variants": [
+    {
+     "file": "ChestnutHorse.glb",
+     "triangles": 1168,
+     "bytes": 21016,
+     "size": [
+      0.561,
+      1.909,
+      2.137
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Chimpanzee",
+   "name": "Chimpanzee",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "africa",
+    "ape",
+    "jungle",
+    "primate",
+    "wild"
+   ],
+   "variants": [
+    {
+     "file": "Chimpanzee.glb",
+     "triangles": 1264,
+     "bytes": 22408,
+     "size": [
+      0.546,
+      0.92,
+      0.898
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Coyote",
+   "name": "Coyote",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "canine",
+    "north america",
+    "predator",
+    "wild"
+   ],
+   "variants": [
+    {
+     "file": "Coyote.glb",
+     "triangles": 1248,
+     "bytes": 22116,
+     "size": [
+      0.398,
+      1.068,
+      1.484
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Deer",
+   "name": "Deer",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "antlered",
+    "deer",
+    "forest",
+    "has variants",
+    "wild"
+   ],
+   "variants": [
+    {
+     "file": "Deer-1.glb",
+     "triangles": 1482,
+     "bytes": 26340,
+     "size": [
+      0.696,
+      2.206,
+      1.843
+     ]
+    },
+    {
+     "file": "Deer-2.glb",
+     "triangles": 1036,
+     "bytes": 19304,
+     "size": [
+      0.317,
+      1.597,
+      1.657
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Dobermann",
+   "name": "Dobermann",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "canine",
+    "dog",
+    "domestic",
+    "pet"
+   ],
+   "variants": [
+    {
+     "file": "Dobermann.glb",
+     "triangles": 1030,
+     "bytes": 18656,
+     "size": [
+      0.293,
+      1.044,
+      1.405
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Donkey",
+   "name": "Donkey",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "domestic",
+    "equine",
+    "farm"
+   ],
+   "variants": [
+    {
+     "file": "Donkey.glb",
+     "triangles": 1256,
+     "bytes": 23564,
+     "size": [
+      0.511,
+      1.53,
+      1.811
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Elephant",
+   "name": "Elephant",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "africa",
+    "large",
+    "savanna",
+    "wild"
+   ],
+   "variants": [
+    {
+     "file": "Elephant.glb",
+     "triangles": 1076,
+     "bytes": 19148,
+     "size": [
+      2.199,
+      3.293,
+      4.728
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Gemsbok",
+   "name": "Gemsbok",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "africa",
+    "antelope",
+    "desert",
+    "horned",
+    "wild"
+   ],
+   "variants": [
+    {
+     "file": "Gemsbok.glb",
+     "triangles": 1496,
+     "bytes": 29428,
+     "size": [
+      0.571,
+      1.872,
+      1.774
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Giraffe",
+   "name": "Giraffe",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "africa",
+    "large",
+    "savanna",
+    "wild"
+   ],
+   "variants": [
+    {
+     "file": "Giraffe.glb",
+     "triangles": 1182,
+     "bytes": 22324,
+     "size": [
+      1.092,
+      4.992,
+      3.063
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Goat",
+   "name": "Goat",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "domestic",
+    "farm",
+    "horned"
+   ],
+   "variants": [
+    {
+     "file": "Goat.glb",
+     "triangles": 1112,
+     "bytes": 20472,
+     "size": [
+      0.327,
+      1.02,
+      1.239
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Gorilla",
+   "name": "Gorilla",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "africa",
+    "ape",
+    "has variants",
+    "jungle",
+    "large",
+    "primate",
+    "wild"
+   ],
+   "variants": [
+    {
+     "file": "Gorilla-1.glb",
+     "triangles": 1306,
+     "bytes": 22872,
+     "size": [
+      0.966,
+      1.678,
+      1.657
+     ]
+    },
+    {
+     "file": "Gorilla-2.glb",
+     "triangles": 1306,
+     "bytes": 22776,
+     "size": [
+      0.769,
+      1.427,
+      1.378
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GrayHorse",
+   "name": "Gray Horse",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "domestic",
+    "equine",
+    "farm",
+    "horse"
+   ],
+   "variants": [
+    {
+     "file": "GrayHorse.glb",
+     "triangles": 1172,
+     "bytes": 21848,
+     "size": [
+      0.561,
+      1.909,
+      2.137
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GraySquirrel",
+   "name": "Gray Squirrel",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "forest",
+    "has variants",
+    "rodent",
+    "small",
+    "urban",
+    "wild"
+   ],
+   "variants": [
+    {
+     "file": "GraySquirrel-1.glb",
+     "triangles": 990,
+     "bytes": 17916,
+     "size": [
+      0.105,
+      0.278,
+      0.316
+     ]
+    },
+    {
+     "file": "GraySquirrel-2.glb",
+     "triangles": 1006,
+     "bytes": 18192,
+     "size": [
+      0.105,
+      0.177,
+      0.294
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GrayWolf",
+   "name": "Gray Wolf",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "canine",
+    "forest",
+    "predator",
+    "wild",
+    "wolf"
+   ],
+   "variants": [
+    {
+     "file": "GrayWolf.glb",
+     "triangles": 1248,
+     "bytes": 22660,
+     "size": [
+      0.356,
+      0.939,
+      1.542
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Greyhound",
+   "name": "Greyhound",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "canine",
+    "dog",
+    "domestic",
+    "pet"
+   ],
+   "variants": [
+    {
+     "file": "Greyhound.glb",
+     "triangles": 1184,
+     "bytes": 25080,
+     "size": [
+      0.197,
+      0.868,
+      1.117
+     ]
+    }
+   ]
+  },
+  {
+   "id": "HarbourSeal",
+   "name": "Harbour Seal",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "coast",
+    "marine",
+    "wild"
+   ],
+   "variants": [
+    {
+     "file": "HarbourSeal.glb",
+     "triangles": 1028,
+     "bytes": 18852,
+     "size": [
+      1.136,
+      0.713,
+      1.921
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Hare",
+   "name": "Hare",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "grassland",
+    "small",
+    "wild"
+   ],
+   "variants": [
+    {
+     "file": "Hare.glb",
+     "triangles": 898,
+     "bytes": 16552,
+     "size": [
+      0.176,
+      0.399,
+      0.397
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Hedgehog",
+   "name": "Hedgehog",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "garden",
+    "nocturnal",
+    "small",
+    "wild"
+   ],
+   "variants": [
+    {
+     "file": "Hedgehog.glb",
+     "triangles": 1028,
+     "bytes": 18444,
+     "size": [
+      0.176,
+      0.198,
+      0.416
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Hippo",
+   "name": "Hippo",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "africa",
+    "large",
+    "river",
+    "wetland",
+    "wild"
+   ],
+   "variants": [
+    {
+     "file": "Hippo.glb",
+     "triangles": 1106,
+     "bytes": 20244,
+     "size": [
+      0.971,
+      1.519,
+      2.931
+     ]
+    }
+   ]
+  },
+  {
+   "id": "HolsteinCow",
+   "name": "Holstein Cow",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "cattle",
+    "domestic",
+    "farm",
+    "has variants"
+   ],
+   "variants": [
+    {
+     "file": "HolsteinCow-1.glb",
+     "triangles": 1194,
+     "bytes": 24632,
+     "size": [
+      0.666,
+      1.313,
+      2.256
+     ]
+    },
+    {
+     "file": "HolsteinCow-2.glb",
+     "triangles": 1240,
+     "bytes": 26668,
+     "size": [
+      0.666,
+      1.3,
+      2.256
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Hyena",
+   "name": "Hyena",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "africa",
+    "predator",
+    "savanna",
+    "wild"
+   ],
+   "variants": [
+    {
+     "file": "Hyena.glb",
+     "triangles": 1212,
+     "bytes": 21520,
+     "size": [
+      0.433,
+      1.144,
+      1.413
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Ibex",
+   "name": "Ibex",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "horned",
+    "mountain",
+    "wild"
+   ],
+   "variants": [
+    {
+     "file": "Ibex.glb",
+     "triangles": 1610,
+     "bytes": 29784,
+     "size": [
+      0.776,
+      1.871,
+      2.064
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KitFox",
+   "name": "Kit Fox",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "canine",
+    "desert",
+    "fox",
+    "north america",
+    "predator",
+    "wild"
+   ],
+   "variants": [
+    {
+     "file": "KitFox.glb",
+     "triangles": 1248,
+     "bytes": 22036,
+     "size": [
+      0.293,
+      0.824,
+      1.378
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KoalaBear",
+   "name": "Koala",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "australia",
+    "forest",
+    "marsupial",
+    "wild"
+   ],
+   "variants": [
+    {
+     "file": "KoalaBear.glb",
+     "triangles": 1374,
+     "bytes": 24360,
+     "size": [
+      0.266,
+      0.441,
+      0.607
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LabradorPuppy",
+   "name": "Labrador Puppy",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "baby",
+    "canine",
+    "dog",
+    "domestic",
+    "pet"
+   ],
+   "variants": [
+    {
+     "file": "LabradorPuppy.glb",
+     "triangles": 1106,
+     "bytes": 20348,
+     "size": [
+      0.184,
+      0.486,
+      0.643
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Lion",
+   "name": "Lion",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "africa",
+    "big cat",
+    "cat",
+    "has variants",
+    "predator",
+    "savanna",
+    "wild"
+   ],
+   "variants": [
+    {
+     "file": "Lion-1.glb",
+     "triangles": 1264,
+     "bytes": 23052,
+     "size": [
+      0.67,
+      1.559,
+      2.4
+     ]
+    },
+    {
+     "file": "Lion-2.glb",
+     "triangles": 1224,
+     "bytes": 22292,
+     "size": [
+      0.57,
+      1.329,
+      2.225
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Llama",
+   "name": "Llama",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "camelid",
+    "domestic",
+    "farm",
+    "has variants",
+    "mountain",
+    "south america"
+   ],
+   "variants": [
+    {
+     "file": "Llama-1.glb",
+     "triangles": 1272,
+     "bytes": 22884,
+     "size": [
+      0.568,
+      1.968,
+      1.584
+     ]
+    },
+    {
+     "file": "Llama-2.glb",
+     "triangles": 1272,
+     "bytes": 22824,
+     "size": [
+      0.568,
+      1.968,
+      1.584
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Mandrill",
+   "name": "Mandrill",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "africa",
+    "jungle",
+    "monkey",
+    "primate",
+    "wild"
+   ],
+   "variants": [
+    {
+     "file": "Mandrill.glb",
+     "triangles": 1306,
+     "bytes": 23652,
+     "size": [
+      0.542,
+      1.091,
+      1.086
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Marmot",
+   "name": "Marmot",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "mountain",
+    "rodent",
+    "small",
+    "wild"
+   ],
+   "variants": [
+    {
+     "file": "Marmot.glb",
+     "triangles": 1232,
+     "bytes": 22784,
+     "size": [
+      0.354,
+      0.441,
+      1.132
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Megaloceros",
+   "name": "Megaloceros",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "antlered",
+    "deer",
+    "extinct",
+    "ice age",
+    "large"
+   ],
+   "variants": [
+    {
+     "file": "Megaloceros.glb",
+     "triangles": 1666,
+     "bytes": 29580,
+     "size": [
+      3.32,
+      3.335,
+      2.905
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Moose",
+   "name": "Moose",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "antlered",
+    "deer",
+    "forest",
+    "has variants",
+    "large",
+    "wild"
+   ],
+   "variants": [
+    {
+     "file": "Moose-1.glb",
+     "triangles": 1134,
+     "bytes": 21012,
+     "size": [
+      1.509,
+      2.433,
+      2.539
+     ]
+    },
+    {
+     "file": "Moose-2.glb",
+     "triangles": 1016,
+     "bytes": 18448,
+     "size": [
+      0.486,
+      1.878,
+      2.255
+     ]
+    }
+   ]
+  },
+  {
+   "id": "MountainLion",
+   "name": "Mountain Lion",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "americas",
+    "big cat",
+    "cat",
+    "mountain",
+    "predator",
+    "wild"
+   ],
+   "variants": [
+    {
+     "file": "MountainLion.glb",
+     "triangles": 1298,
+     "bytes": 23372,
+     "size": [
+      0.463,
+      1.009,
+      1.779
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Mouse",
+   "name": "Mouse",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "rodent",
+    "small",
+    "urban"
+   ],
+   "variants": [
+    {
+     "file": "Mouse.glb",
+     "triangles": 1052,
+     "bytes": 18956,
+     "size": [
+      0.217,
+      0.201,
+      1.017
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Muskox",
+   "name": "Muskox",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "arctic",
+    "horned",
+    "large",
+    "wild"
+   ],
+   "variants": [
+    {
+     "file": "Muskox.glb",
+     "triangles": 1324,
+     "bytes": 23172,
+     "size": [
+      1.279,
+      2.124,
+      3.387
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Okapi",
+   "name": "Okapi",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "africa",
+    "jungle",
+    "wild"
+   ],
+   "variants": [
+    {
+     "file": "Okapi.glb",
+     "triangles": 1338,
+     "bytes": 27932,
+     "size": [
+      0.457,
+      1.591,
+      1.829
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Opossum",
+   "name": "Opossum",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "americas",
+    "marsupial",
+    "nocturnal",
+    "wild"
+   ],
+   "variants": [
+    {
+     "file": "Opossum.glb",
+     "triangles": 1054,
+     "bytes": 18816,
+     "size": [
+      0.231,
+      0.328,
+      1.069
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Orangutan",
+   "name": "Orangutan",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "ape",
+    "asia",
+    "has variants",
+    "jungle",
+    "primate",
+    "wild"
+   ],
+   "variants": [
+    {
+     "file": "Orangutan-1.glb",
+     "triangles": 1264,
+     "bytes": 22248,
+     "size": [
+      0.681,
+      1.011,
+      1.1
+     ]
+    },
+    {
+     "file": "Orangutan-2.glb",
+     "triangles": 1300,
+     "bytes": 22824,
+     "size": [
+      0.778,
+      1.143,
+      1.256
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Oryx",
+   "name": "Oryx",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "africa",
+    "antelope",
+    "desert",
+    "horned",
+    "wild"
+   ],
+   "variants": [
+    {
+     "file": "Oryx.glb",
+     "triangles": 1600,
+     "bytes": 27644,
+     "size": [
+      0.571,
+      1.778,
+      1.787
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Otter",
+   "name": "Otter",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "river",
+    "wetland",
+    "wild"
+   ],
+   "variants": [
+    {
+     "file": "Otter.glb",
+     "triangles": 926,
+     "bytes": 17024,
+     "size": [
+      0.181,
+      0.316,
+      0.943
+     ]
+    }
+   ]
+  },
+  {
+   "id": "PalominoHorse",
+   "name": "Palomino Horse",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "domestic",
+    "equine",
+    "farm",
+    "horse"
+   ],
+   "variants": [
+    {
+     "file": "PalominoHorse.glb",
+     "triangles": 1174,
+     "bytes": 21832,
+     "size": [
+      0.561,
+      1.909,
+      2.137
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Panda",
+   "name": "Panda",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "asia",
+    "bear",
+    "forest",
+    "wild"
+   ],
+   "variants": [
+    {
+     "file": "Panda.glb",
+     "triangles": 1198,
+     "bytes": 21976,
+     "size": [
+      0.76,
+      1.079,
+      1.874
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Pig",
+   "name": "Pig",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "domestic",
+    "farm",
+    "pig"
+   ],
+   "variants": [
+    {
+     "file": "Pig.glb",
+     "triangles": 1040,
+     "bytes": 18980,
+     "size": [
+      0.554,
+      0.815,
+      1.481
+     ]
+    }
+   ]
+  },
+  {
+   "id": "PolarBear",
+   "name": "Polar Bear",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "arctic",
+    "bear",
+    "large",
+    "predator",
+    "wild"
+   ],
+   "variants": [
+    {
+     "file": "PolarBear.glb",
+     "triangles": 996,
+     "bytes": 19532,
+     "size": [
+      0.909,
+      1.487,
+      2.238
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Poodle",
+   "name": "Poodle",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "canine",
+    "dog",
+    "domestic",
+    "pet"
+   ],
+   "variants": [
+    {
+     "file": "Poodle.glb",
+     "triangles": 1310,
+     "bytes": 23708,
+     "size": [
+      0.278,
+      0.868,
+      0.867
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Pronghorn",
+   "name": "Pronghorn",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "grassland",
+    "horned",
+    "north america",
+    "wild"
+   ],
+   "variants": [
+    {
+     "file": "Pronghorn.glb",
+     "triangles": 1112,
+     "bytes": 20488,
+     "size": [
+      0.361,
+      1.738,
+      1.657
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Rabbit",
+   "name": "Rabbit",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "grassland",
+    "pet",
+    "small"
+   ],
+   "variants": [
+    {
+     "file": "Rabbit.glb",
+     "triangles": 870,
+     "bytes": 15948,
+     "size": [
+      0.185,
+      0.318,
+      0.482
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Raccoon",
+   "name": "Raccoon",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "forest",
+    "nocturnal",
+    "north america",
+    "small",
+    "wild"
+   ],
+   "variants": [
+    {
+     "file": "Raccoon.glb",
+     "triangles": 1134,
+     "bytes": 21892,
+     "size": [
+      0.23,
+      0.341,
+      0.896
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Rat",
+   "name": "Rat",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "rodent",
+    "small",
+    "urban"
+   ],
+   "variants": [
+    {
+     "file": "Rat.glb",
+     "triangles": 1018,
+     "bytes": 18404,
+     "size": [
+      0.353,
+      0.37,
+      1.424
+     ]
+    }
+   ]
+  },
+  {
+   "id": "RedFox",
+   "name": "Red Fox",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "canine",
+    "forest",
+    "fox",
+    "predator",
+    "wild"
+   ],
+   "variants": [
+    {
+     "file": "RedFox.glb",
+     "triangles": 1248,
+     "bytes": 22436,
+     "size": [
+      0.255,
+      0.783,
+      1.166
+     ]
+    }
+   ]
+  },
+  {
+   "id": "RedPanda",
+   "name": "Red Panda",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "asia",
+    "forest",
+    "mountain",
+    "wild"
+   ],
+   "variants": [
+    {
+     "file": "RedPanda.glb",
+     "triangles": 1336,
+     "bytes": 23448,
+     "size": [
+      0.27,
+      0.385,
+      0.933
+     ]
+    }
+   ]
+  },
+  {
+   "id": "RedSquirrel",
+   "name": "Red Squirrel",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "forest",
+    "has variants",
+    "rodent",
+    "small",
+    "wild"
+   ],
+   "variants": [
+    {
+     "file": "RedSquirrel-1.glb",
+     "triangles": 990,
+     "bytes": 17916,
+     "size": [
+      0.105,
+      0.278,
+      0.316
+     ]
+    },
+    {
+     "file": "RedSquirrel-2.glb",
+     "triangles": 1006,
+     "bytes": 18192,
+     "size": [
+      0.105,
+      0.177,
+      0.294
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Rhino",
+   "name": "Rhino",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "africa",
+    "horned",
+    "large",
+    "savanna",
+    "wild"
+   ],
+   "variants": [
+    {
+     "file": "Rhino.glb",
+     "triangles": 1006,
+     "bytes": 18920,
+     "size": [
+      1.027,
+      1.976,
+      3.359
+     ]
+    }
+   ]
+  },
+  {
+   "id": "RockyMountainElk",
+   "name": "Rocky Mountain Elk",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "antlered",
+    "deer",
+    "has variants",
+    "mountain",
+    "north america",
+    "wild"
+   ],
+   "variants": [
+    {
+     "file": "RockyMountainElk-1.glb",
+     "triangles": 1598,
+     "bytes": 27944,
+     "size": [
+      0.641,
+      2.296,
+      1.915
+     ]
+    },
+    {
+     "file": "RockyMountainElk-2.glb",
+     "triangles": 1230,
+     "bytes": 21964,
+     "size": [
+      0.548,
+      1.521,
+      1.834
+     ]
+    }
+   ]
+  },
+  {
+   "id": "SableAntelope",
+   "name": "Sable Antelope",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "africa",
+    "antelope",
+    "horned",
+    "savanna",
+    "wild"
+   ],
+   "variants": [
+    {
+     "file": "SableAntelope.glb",
+     "triangles": 1492,
+     "bytes": 29020,
+     "size": [
+      0.519,
+      1.842,
+      1.708
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Sheep",
+   "name": "Sheep",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "domestic",
+    "farm"
+   ],
+   "variants": [
+    {
+     "file": "Sheep.glb",
+     "triangles": 972,
+     "bytes": 18200,
+     "size": [
+      0.406,
+      0.915,
+      1.273
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Skunk",
+   "name": "Skunk",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "forest",
+    "nocturnal",
+    "north america",
+    "small",
+    "wild"
+   ],
+   "variants": [
+    {
+     "file": "Skunk.glb",
+     "triangles": 1004,
+     "bytes": 19912,
+     "size": [
+      0.213,
+      0.284,
+      0.918
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Sloth",
+   "name": "Sloth",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "jungle",
+    "south america",
+    "wild"
+   ],
+   "variants": [
+    {
+     "file": "Sloth.glb",
+     "triangles": 1328,
+     "bytes": 23436,
+     "size": [
+      0.647,
+      0.594,
+      0.924
+     ]
+    }
+   ]
+  },
+  {
+   "id": "SnowLeopard",
+   "name": "Snow Leopard",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "asia",
+    "big cat",
+    "cat",
+    "mountain",
+    "predator",
+    "wild"
+   ],
+   "variants": [
+    {
+     "file": "SnowLeopard.glb",
+     "triangles": 1314,
+     "bytes": 24484,
+     "size": [
+      0.597,
+      1.467,
+      3.034
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Tiger",
+   "name": "Tiger",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "asia",
+    "big cat",
+    "cat",
+    "jungle",
+    "predator",
+    "wild"
+   ],
+   "variants": [
+    {
+     "file": "Tiger.glb",
+     "triangles": 1290,
+     "bytes": 23664,
+     "size": [
+      0.584,
+      1.406,
+      2.178
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VampireBat",
+   "name": "Vampire Bat",
+   "category": "Mammals",
+   "sourceGroup": "Birds",
+   "tags": [
+    "americas",
+    "bat",
+    "flying",
+    "nocturnal",
+    "wild"
+   ],
+   "variants": [
+    {
+     "file": "VampireBat.glb",
+     "triangles": 726,
+     "bytes": 15132,
+     "size": [
+      1.492,
+      0.136,
+      0.462
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Walrus",
+   "name": "Walrus",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "arctic",
+    "large",
+    "marine",
+    "wild"
+   ],
+   "variants": [
+    {
+     "file": "Walrus.glb",
+     "triangles": 1126,
+     "bytes": 20124,
+     "size": [
+      1.471,
+      0.97,
+      2.227
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WhiteCow",
+   "name": "White Cow",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "cattle",
+    "domestic",
+    "farm",
+    "has variants"
+   ],
+   "variants": [
+    {
+     "file": "WhiteCow-1.glb",
+     "triangles": 1134,
+     "bytes": 20864,
+     "size": [
+      0.666,
+      1.313,
+      2.256
+     ]
+    },
+    {
+     "file": "WhiteCow-2.glb",
+     "triangles": 1218,
+     "bytes": 22768,
+     "size": [
+      0.666,
+      1.3,
+      2.256
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WhiteTiger",
+   "name": "White Tiger",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "asia",
+    "big cat",
+    "cat",
+    "jungle",
+    "predator",
+    "wild"
+   ],
+   "variants": [
+    {
+     "file": "WhiteTiger.glb",
+     "triangles": 1292,
+     "bytes": 23672,
+     "size": [
+      0.584,
+      1.406,
+      2.178
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WildHorse",
+   "name": "Wild Horse",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "equine",
+    "grassland",
+    "horse",
+    "wild"
+   ],
+   "variants": [
+    {
+     "file": "WildHorse.glb",
+     "triangles": 1224,
+     "bytes": 22160,
+     "size": [
+      0.568,
+      1.788,
+      2.26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Wildebeest",
+   "name": "Wildebeest",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "africa",
+    "antelope",
+    "horned",
+    "savanna",
+    "wild"
+   ],
+   "variants": [
+    {
+     "file": "Wildebeest.glb",
+     "triangles": 1604,
+     "bytes": 29004,
+     "size": [
+      0.856,
+      1.612,
+      1.809
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WoolyMammoth",
+   "name": "Woolly Mammoth",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "arctic",
+    "extinct",
+    "ice age",
+    "large"
+   ],
+   "variants": [
+    {
+     "file": "WoolyMammoth.glb",
+     "triangles": 1184,
+     "bytes": 22632,
+     "size": [
+      2.354,
+      4.114,
+      6.417
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Zebra",
+   "name": "Zebra",
+   "category": "Mammals",
+   "sourceGroup": "Animals",
+   "tags": [
+    "africa",
+    "equine",
+    "savanna",
+    "wild"
+   ],
+   "variants": [
+    {
+     "file": "Zebra.glb",
+     "triangles": 1574,
+     "bytes": 35652,
+     "size": [
+      0.689,
+      2.207,
+      2.723
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ArcticTern",
+   "name": "Arctic Tern",
+   "category": "Birds",
+   "sourceGroup": "Birds",
+   "tags": [
+    "arctic",
+    "coast",
+    "in flight",
+    "seabird"
+   ],
+   "variants": [
+    {
+     "file": "ArcticTern.glb",
+     "triangles": 494,
+     "bytes": 10536,
+     "size": [
+      1.301,
+      0.145,
+      0.615
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BabyPenguin",
+   "name": "Baby Penguin",
+   "category": "Birds",
+   "sourceGroup": "BirdsUpright",
+   "tags": [
+    "antarctic",
+    "baby",
+    "flightless",
+    "seabird",
+    "standing"
+   ],
+   "variants": [
+    {
+     "file": "BabyPenguin.glb",
+     "triangles": 810,
+     "bytes": 15504,
+     "size": [
+      0.378,
+      0.731,
+      0.329
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Chicken",
+   "name": "Chicken",
+   "category": "Birds",
+   "sourceGroup": "BirdsUpright",
+   "tags": [
+    "domestic",
+    "farm",
+    "has variants",
+    "standing"
+   ],
+   "variants": [
+    {
+     "file": "Chicken-1.glb",
+     "triangles": 1082,
+     "bytes": 20172,
+     "size": [
+      0.3,
+      0.622,
+      0.656
+     ]
+    },
+    {
+     "file": "Chicken-2.glb",
+     "triangles": 884,
+     "bytes": 19820,
+     "size": [
+      0.252,
+      0.539,
+      0.488
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Condor",
+   "name": "Condor",
+   "category": "Birds",
+   "sourceGroup": "Birds",
+   "tags": [
+    "americas",
+    "in flight",
+    "large",
+    "mountain",
+    "raptor",
+    "scavenger"
+   ],
+   "variants": [
+    {
+     "file": "Condor.glb",
+     "triangles": 1440,
+     "bytes": 26724,
+     "size": [
+      2.578,
+      0.308,
+      0.8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Crane",
+   "name": "Crane",
+   "category": "Birds",
+   "sourceGroup": "BirdsUpright",
+   "tags": [
+    "standing",
+    "wetland"
+   ],
+   "variants": [
+    {
+     "file": "Crane.glb",
+     "triangles": 792,
+     "bytes": 15376,
+     "size": [
+      0.349,
+      1.32,
+      1.44
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Crow",
+   "name": "Crow",
+   "category": "Birds",
+   "sourceGroup": "Birds",
+   "tags": [
+    "corvid",
+    "in flight",
+    "urban"
+   ],
+   "variants": [
+    {
+     "file": "Crow.glb",
+     "triangles": 1432,
+     "bytes": 25192,
+     "size": [
+      1.16,
+      0.206,
+      0.574
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GroundedCrow",
+   "name": "Crow (standing)",
+   "category": "Birds",
+   "sourceGroup": "BirdsUpright",
+   "tags": [
+    "corvid",
+    "standing",
+    "urban"
+   ],
+   "variants": [
+    {
+     "file": "GroundedCrow.glb",
+     "triangles": 712,
+     "bytes": 13664,
+     "size": [
+      0.098,
+      0.164,
+      0.321
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Dove",
+   "name": "Dove",
+   "category": "Birds",
+   "sourceGroup": "Birds",
+   "tags": [
+    "in flight",
+    "urban"
+   ],
+   "variants": [
+    {
+     "file": "Dove.glb",
+     "triangles": 1408,
+     "bytes": 25548,
+     "size": [
+      1.104,
+      0.182,
+      0.513
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Eagle",
+   "name": "Eagle",
+   "category": "Birds",
+   "sourceGroup": "Birds",
+   "tags": [
+    "in flight",
+    "mountain",
+    "predator",
+    "raptor"
+   ],
+   "variants": [
+    {
+     "file": "Eagle.glb",
+     "triangles": 1488,
+     "bytes": 28392,
+     "size": [
+      2.753,
+      0.449,
+      0.935
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Falcon",
+   "name": "Falcon",
+   "category": "Birds",
+   "sourceGroup": "Birds",
+   "tags": [
+    "in flight",
+    "predator",
+    "raptor"
+   ],
+   "variants": [
+    {
+     "file": "Falcon.glb",
+     "triangles": 1484,
+     "bytes": 27968,
+     "size": [
+      1.54,
+      0.195,
+      0.552
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Goose",
+   "name": "Goose",
+   "category": "Birds",
+   "sourceGroup": "Birds",
+   "tags": [
+    "in flight",
+    "waterfowl",
+    "wetland"
+   ],
+   "variants": [
+    {
+     "file": "Goose.glb",
+     "triangles": 1480,
+     "bytes": 28084,
+     "size": [
+      1.506,
+      0.185,
+      0.857
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Grackle",
+   "name": "Grackle",
+   "category": "Birds",
+   "sourceGroup": "Birds",
+   "tags": [
+    "in flight",
+    "north america",
+    "songbird"
+   ],
+   "variants": [
+    {
+     "file": "Grackle.glb",
+     "triangles": 1360,
+     "bytes": 23828,
+     "size": [
+      0.908,
+      0.226,
+      0.681
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Gull",
+   "name": "Gull",
+   "category": "Birds",
+   "sourceGroup": "Birds",
+   "tags": [
+    "coast",
+    "in flight",
+    "seabird"
+   ],
+   "variants": [
+    {
+     "file": "Gull.glb",
+     "triangles": 1512,
+     "bytes": 31572,
+     "size": [
+      1.527,
+      0.172,
+      0.598
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Hummingbird",
+   "name": "Hummingbird",
+   "category": "Birds",
+   "sourceGroup": "Birds",
+   "tags": [
+    "americas",
+    "in flight",
+    "small"
+   ],
+   "variants": [
+    {
+     "file": "Hummingbird.glb",
+     "triangles": 780,
+     "bytes": 16644,
+     "size": [
+      0.385,
+      0.095,
+      0.319
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Mallard",
+   "name": "Mallard",
+   "category": "Birds",
+   "sourceGroup": "Birds",
+   "tags": [
+    "duck",
+    "in flight",
+    "waterfowl",
+    "wetland"
+   ],
+   "variants": [
+    {
+     "file": "Mallard.glb",
+     "triangles": 1448,
+     "bytes": 26996,
+     "size": [
+      1.815,
+      0.325,
+      0.871
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Ostrich",
+   "name": "Ostrich",
+   "category": "Birds",
+   "sourceGroup": "BirdsUpright",
+   "tags": [
+    "africa",
+    "flightless",
+    "large",
+    "savanna",
+    "standing"
+   ],
+   "variants": [
+    {
+     "file": "Ostrich.glb",
+     "triangles": 1044,
+     "bytes": 23856,
+     "size": [
+      0.522,
+      2.229,
+      1.758
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Peacock",
+   "name": "Peacock",
+   "category": "Birds",
+   "sourceGroup": "BirdsUpright",
+   "tags": [
+    "asia",
+    "domestic",
+    "has variants",
+    "standing"
+   ],
+   "variants": [
+    {
+     "file": "Peacock-1.glb",
+     "triangles": 2608,
+     "bytes": 64628,
+     "size": [
+      2.385,
+      1.753,
+      1.303
+     ]
+    },
+    {
+     "file": "Peacock-2.glb",
+     "triangles": 696,
+     "bytes": 13872,
+     "size": [
+      0.361,
+      0.938,
+      1.341
+     ]
+    }
+   ]
+  },
+  {
+   "id": "PekinDuck",
+   "name": "Pekin Duck",
+   "category": "Birds",
+   "sourceGroup": "BirdsUpright",
+   "tags": [
+    "domestic",
+    "duck",
+    "farm",
+    "standing",
+    "waterfowl"
+   ],
+   "variants": [
+    {
+     "file": "PekinDuck.glb",
+     "triangles": 944,
+     "bytes": 18904,
+     "size": [
+      0.282,
+      0.638,
+      0.73
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Penguin",
+   "name": "Penguin",
+   "category": "Birds",
+   "sourceGroup": "BirdsUpright",
+   "tags": [
+    "antarctic",
+    "flightless",
+    "seabird",
+    "standing"
+   ],
+   "variants": [
+    {
+     "file": "Penguin.glb",
+     "triangles": 776,
+     "bytes": 16088,
+     "size": [
+      0.912,
+      1.317,
+      0.559
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Pigeon",
+   "name": "Pigeon",
+   "category": "Birds",
+   "sourceGroup": "Birds",
+   "tags": [
+    "in flight",
+    "urban"
+   ],
+   "variants": [
+    {
+     "file": "Pigeon.glb",
+     "triangles": 1408,
+     "bytes": 25332,
+     "size": [
+      1.058,
+      0.176,
+      0.492
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GroundedPigeon",
+   "name": "Pigeon (standing)",
+   "category": "Birds",
+   "sourceGroup": "BirdsUpright",
+   "tags": [
+    "standing",
+    "urban"
+   ],
+   "variants": [
+    {
+     "file": "GroundedPigeon.glb",
+     "triangles": 1156,
+     "bytes": 22652,
+     "size": [
+      0.092,
+      0.217,
+      0.203
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Ptarmigan",
+   "name": "Ptarmigan",
+   "category": "Birds",
+   "sourceGroup": "BirdsUpright",
+   "tags": [
+    "arctic",
+    "mountain",
+    "standing"
+   ],
+   "variants": [
+    {
+     "file": "Ptarmigan.glb",
+     "triangles": 850,
+     "bytes": 16036,
+     "size": [
+      0.247,
+      0.442,
+      0.611
+     ]
+    }
+   ]
+  },
+  {
+   "id": "SnowyOwl",
+   "name": "Snowy Owl",
+   "category": "Birds",
+   "sourceGroup": "Birds",
+   "tags": [
+    "arctic",
+    "in flight",
+    "nocturnal",
+    "predator",
+    "raptor"
+   ],
+   "variants": [
+    {
+     "file": "SnowyOwl.glb",
+     "triangles": 1016,
+     "bytes": 18748,
+     "size": [
+      1.915,
+      0.346,
+      0.741
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Swallow",
+   "name": "Swallow",
+   "category": "Birds",
+   "sourceGroup": "Birds",
+   "tags": [
+    "in flight",
+    "small",
+    "songbird"
+   ],
+   "variants": [
+    {
+     "file": "Swallow.glb",
+     "triangles": 414,
+     "bytes": 10752,
+     "size": [
+      0.516,
+      0.081,
+      0.537
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Swan",
+   "name": "Swan",
+   "category": "Birds",
+   "sourceGroup": "BirdsUpright",
+   "tags": [
+    "standing",
+    "waterfowl",
+    "wetland"
+   ],
+   "variants": [
+    {
+     "file": "Swan.glb",
+     "triangles": 1084,
+     "bytes": 21368,
+     "size": [
+      0.769,
+      1.316,
+      1.569
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Turkey",
+   "name": "Turkey",
+   "category": "Birds",
+   "sourceGroup": "BirdsUpright",
+   "tags": [
+    "domestic",
+    "farm",
+    "north america",
+    "standing"
+   ],
+   "variants": [
+    {
+     "file": "Turkey.glb",
+     "triangles": 1122,
+     "bytes": 20644,
+     "size": [
+      0.674,
+      0.754,
+      0.694
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Vulture",
+   "name": "Vulture",
+   "category": "Birds",
+   "sourceGroup": "Birds",
+   "tags": [
+    "in flight",
+    "raptor",
+    "scavenger"
+   ],
+   "variants": [
+    {
+     "file": "Vulture.glb",
+     "triangles": 1084,
+     "bytes": 21392,
+     "size": [
+      3.287,
+      0.322,
+      1.175
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WildDuck",
+   "name": "Wild Duck",
+   "category": "Birds",
+   "sourceGroup": "BirdsUpright",
+   "tags": [
+    "duck",
+    "has variants",
+    "standing",
+    "waterfowl",
+    "wetland"
+   ],
+   "variants": [
+    {
+     "file": "WildDuck-1.glb",
+     "triangles": 912,
+     "bytes": 17432,
+     "size": [
+      0.267,
+      0.629,
+      0.69
+     ]
+    },
+    {
+     "file": "WildDuck-2.glb",
+     "triangles": 912,
+     "bytes": 17912,
+     "size": [
+      0.267,
+      0.629,
+      0.69
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Alligator",
+   "name": "Alligator",
+   "category": "Reptiles",
+   "sourceGroup": "Reptiles",
+   "tags": [
+    "americas",
+    "crocodilian",
+    "large",
+    "predator",
+    "wetland"
+   ],
+   "variants": [
+    {
+     "file": "Alligator.glb",
+     "triangles": 1012,
+     "bytes": 18988,
+     "size": [
+      1.734,
+      0.673,
+      5.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Chameleon",
+   "name": "Chameleon",
+   "category": "Reptiles",
+   "sourceGroup": "Reptiles",
+   "tags": [
+    "africa",
+    "jungle",
+    "lizard"
+   ],
+   "variants": [
+    {
+     "file": "Chameleon.glb",
+     "triangles": 1152,
+     "bytes": 20672,
+     "size": [
+      1.021,
+      0.703,
+      1.409
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CoralSnake",
+   "name": "Coral Snake",
+   "category": "Reptiles",
+   "sourceGroup": "Reptiles",
+   "tags": [
+    "americas",
+    "snake",
+    "venomous"
+   ],
+   "variants": [
+    {
+     "file": "CoralSnake.glb",
+     "triangles": 1436,
+     "bytes": 42420,
+     "size": [
+      0.564,
+      0.552,
+      0.666
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Crocodile",
+   "name": "Crocodile",
+   "category": "Reptiles",
+   "sourceGroup": "Reptiles",
+   "tags": [
+    "crocodilian",
+    "large",
+    "predator",
+    "river",
+    "wetland"
+   ],
+   "variants": [
+    {
+     "file": "Crocodile.glb",
+     "triangles": 1048,
+     "bytes": 19160,
+     "size": [
+      1.435,
+      0.554,
+      4.682
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Gecko",
+   "name": "Gecko",
+   "category": "Reptiles",
+   "sourceGroup": "Reptiles",
+   "tags": [
+    "lizard",
+    "small"
+   ],
+   "variants": [
+    {
+     "file": "Gecko.glb",
+     "triangles": 1136,
+     "bytes": 20776,
+     "size": [
+      2.79,
+      1.889,
+      8.875
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GreenIguana",
+   "name": "Green Iguana",
+   "category": "Reptiles",
+   "sourceGroup": "Reptiles",
+   "tags": [
+    "americas",
+    "jungle",
+    "lizard"
+   ],
+   "variants": [
+    {
+     "file": "GreenIguana.glb",
+     "triangles": 1096,
+     "bytes": 20596,
+     "size": [
+      0.75,
+      0.31,
+      1.693
+     ]
+    }
+   ]
+  },
+  {
+   "id": "KomodoDragon",
+   "name": "Komodo Dragon",
+   "category": "Reptiles",
+   "sourceGroup": "Reptiles",
+   "tags": [
+    "asia",
+    "large",
+    "lizard",
+    "predator"
+   ],
+   "variants": [
+    {
+     "file": "KomodoDragon.glb",
+     "triangles": 1092,
+     "bytes": 21820,
+     "size": [
+      0.947,
+      0.392,
+      2.673
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Rattlesnake",
+   "name": "Rattlesnake",
+   "category": "Reptiles",
+   "sourceGroup": "Reptiles",
+   "tags": [
+    "americas",
+    "desert",
+    "snake",
+    "venomous"
+   ],
+   "variants": [
+    {
+     "file": "Rattlesnake.glb",
+     "triangles": 1482,
+     "bytes": 37720,
+     "size": [
+      0.59,
+      0.578,
+      0.695
+     ]
+    }
+   ]
+  },
+  {
+   "id": "RockIguana",
+   "name": "Rock Iguana",
+   "category": "Reptiles",
+   "sourceGroup": "Reptiles",
+   "tags": [
+    "americas",
+    "lizard"
+   ],
+   "variants": [
+    {
+     "file": "RockIguana.glb",
+     "triangles": 1092,
+     "bytes": 20312,
+     "size": [
+      0.649,
+      0.26,
+      1.463
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Tortoise",
+   "name": "Tortoise",
+   "category": "Reptiles",
+   "sourceGroup": "Reptiles",
+   "tags": [
+    "armoured"
+   ],
+   "variants": [
+    {
+     "file": "Tortoise.glb",
+     "triangles": 652,
+     "bytes": 16548,
+     "size": [
+      0.843,
+      0.698,
+      1.267
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GreenFrog",
+   "name": "Green Frog",
+   "category": "Amphibians",
+   "sourceGroup": "Amphibians",
+   "tags": [
+    "frog",
+    "wetland"
+   ],
+   "variants": [
+    {
+     "file": "GreenFrog.glb",
+     "triangles": 1078,
+     "bytes": 19748,
+     "size": [
+      1.099,
+      0.529,
+      1.619
+     ]
+    }
+   ]
+  },
+  {
+   "id": "RedEyedTreeFrog",
+   "name": "Red Eyed Tree Frog",
+   "category": "Amphibians",
+   "sourceGroup": "Amphibians",
+   "tags": [
+    "americas",
+    "frog",
+    "jungle"
+   ],
+   "variants": [
+    {
+     "file": "RedEyedTreeFrog.glb",
+     "triangles": 1570,
+     "bytes": 29096,
+     "size": [
+      1.149,
+      0.584,
+      0.981
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Toad",
+   "name": "Toad",
+   "category": "Amphibians",
+   "sourceGroup": "Amphibians",
+   "tags": [
+    "garden",
+    "wetland"
+   ],
+   "variants": [
+    {
+     "file": "Toad.glb",
+     "triangles": 1238,
+     "bytes": 21872,
+     "size": [
+      1.042,
+      0.637,
+      1.045
+     ]
+    }
+   ]
+  },
+  {
+   "id": "AlderLeafBeetle",
+   "name": "Alder Leaf Beetle",
+   "category": "Insects",
+   "sourceGroup": "Insects",
+   "tags": [
+    "beetle"
+   ],
+   "variants": [
+    {
+     "file": "AlderLeafBeetle.glb",
+     "triangles": 1000,
+     "bytes": 29400,
+     "size": [
+      1.416,
+      0.482,
+      1.823
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Bee",
+   "name": "Bee",
+   "category": "Insects",
+   "sourceGroup": "FlyingInsects",
+   "tags": [
+    "flying",
+    "garden",
+    "pollinator"
+   ],
+   "variants": [
+    {
+     "file": "Bee.glb",
+     "triangles": 1280,
+     "bytes": 28060,
+     "size": [
+      0.34,
+      0.114,
+      0.228
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BlackAnt",
+   "name": "Black Ant",
+   "category": "Insects",
+   "sourceGroup": "Insects",
+   "tags": [
+    "ant",
+    "garden",
+    "small"
+   ],
+   "variants": [
+    {
+     "file": "BlackAnt.glb",
+     "triangles": 1382,
+     "bytes": 30952,
+     "size": [
+      0.997,
+      0.478,
+      1.193
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BlueFly",
+   "name": "Blue Fly",
+   "category": "Insects",
+   "sourceGroup": "FlyingInsects",
+   "tags": [
+    "fly",
+    "flying",
+    "pest"
+   ],
+   "variants": [
+    {
+     "file": "BlueFly.glb",
+     "triangles": 652,
+     "bytes": 13384,
+     "size": [
+      0.184,
+      0.078,
+      0.13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BlueMorphoButterfly",
+   "name": "Blue Morpho Butterfly",
+   "category": "Insects",
+   "sourceGroup": "FlyingInsects",
+   "tags": [
+    "butterfly",
+    "flying",
+    "jungle",
+    "pollinator"
+   ],
+   "variants": [
+    {
+     "file": "BlueMorphoButterfly.glb",
+     "triangles": 988,
+     "bytes": 26352,
+     "size": [
+      0.656,
+      0.078,
+      0.62
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Caterpillar",
+   "name": "Caterpillar",
+   "category": "Insects",
+   "sourceGroup": "Insects",
+   "tags": [
+    "garden",
+    "larva"
+   ],
+   "variants": [
+    {
+     "file": "Caterpillar.glb",
+     "triangles": 1232,
+     "bytes": 31376,
+     "size": [
+      0.264,
+      0.379,
+      1.27
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Cicada",
+   "name": "Cicada",
+   "category": "Insects",
+   "sourceGroup": "FlyingInsects",
+   "tags": [
+    "flying"
+   ],
+   "variants": [
+    {
+     "file": "Cicada.glb",
+     "triangles": 572,
+     "bytes": 13380,
+     "size": [
+      0.42,
+      0.098,
+      0.235
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Roach",
+   "name": "Cockroach",
+   "category": "Insects",
+   "sourceGroup": "Insects",
+   "tags": [
+    "nocturnal",
+    "pest",
+    "urban"
+   ],
+   "variants": [
+    {
+     "file": "Roach.glb",
+     "triangles": 1000,
+     "bytes": 25420,
+     "size": [
+      1.469,
+      0.53,
+      2.082
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CowboyBeetle",
+   "name": "Cowboy Beetle",
+   "category": "Insects",
+   "sourceGroup": "Insects",
+   "tags": [
+    "australia",
+    "beetle"
+   ],
+   "variants": [
+    {
+     "file": "CowboyBeetle.glb",
+     "triangles": 946,
+     "bytes": 24380,
+     "size": [
+      1.889,
+      0.541,
+      1.988
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Cricket",
+   "name": "Cricket",
+   "category": "Insects",
+   "sourceGroup": "Insects",
+   "tags": [
+    "grassland",
+    "nocturnal"
+   ],
+   "variants": [
+    {
+     "file": "Cricket.glb",
+     "triangles": 772,
+     "bytes": 21240,
+     "size": [
+      3.705,
+      1.594,
+      5.691
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Dragonfly",
+   "name": "Dragonfly",
+   "category": "Insects",
+   "sourceGroup": "FlyingInsects",
+   "tags": [
+    "flying",
+    "wetland"
+   ],
+   "variants": [
+    {
+     "file": "Dragonfly.glb",
+     "triangles": 692,
+     "bytes": 17284,
+     "size": [
+      1.069,
+      0.229,
+      0.815
+     ]
+    }
+   ]
+  },
+  {
+   "id": "FireAnt",
+   "name": "Fire Ant",
+   "category": "Insects",
+   "sourceGroup": "Insects",
+   "tags": [
+    "ant",
+    "pest",
+    "small",
+    "venomous"
+   ],
+   "variants": [
+    {
+     "file": "FireAnt.glb",
+     "triangles": 1382,
+     "bytes": 30948,
+     "size": [
+      1.418,
+      0.601,
+      1.569
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Firefly",
+   "name": "Firefly",
+   "category": "Insects",
+   "sourceGroup": "FlyingInsects",
+   "tags": [
+    "beetle",
+    "flying",
+    "glowing",
+    "nocturnal",
+    "transparent parts"
+   ],
+   "variants": [
+    {
+     "file": "Firefly.glb",
+     "triangles": 952,
+     "bytes": 28800,
+     "size": [
+      0.167,
+      0.245,
+      0.229
+     ]
+    }
+   ]
+  },
+  {
+   "id": "DrosophilaMelanogaster",
+   "name": "Fruit Fly (Drosophila melanogaster)",
+   "category": "Insects",
+   "sourceGroup": "FlyingInsects",
+   "tags": [
+    "fly",
+    "flying",
+    "small"
+   ],
+   "variants": [
+    {
+     "file": "DrosophilaMelanogaster.glb",
+     "triangles": 652,
+     "bytes": 14208,
+     "size": [
+      0.103,
+      0.044,
+      0.07
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GoldenStagBeetle",
+   "name": "Golden Stag Beetle",
+   "category": "Insects",
+   "sourceGroup": "Insects",
+   "tags": [
+    "australia",
+    "beetle"
+   ],
+   "variants": [
+    {
+     "file": "GoldenStagBeetle.glb",
+     "triangles": 940,
+     "bytes": 26180,
+     "size": [
+      0.89,
+      0.339,
+      1.395
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Grasshopper",
+   "name": "Grasshopper",
+   "category": "Insects",
+   "sourceGroup": "Insects",
+   "tags": [
+    "grassland",
+    "transparent parts"
+   ],
+   "variants": [
+    {
+     "file": "Grasshopper.glb",
+     "triangles": 824,
+     "bytes": 23584,
+     "size": [
+      4.165,
+      2.253,
+      4.773
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Ladybug",
+   "name": "Ladybug",
+   "category": "Insects",
+   "sourceGroup": "Insects",
+   "tags": [
+    "beetle",
+    "garden",
+    "has variants"
+   ],
+   "variants": [
+    {
+     "file": "Ladybug-1.glb",
+     "triangles": 1122,
+     "bytes": 25232,
+     "size": [
+      0.833,
+      0.391,
+      0.875
+     ]
+    },
+    {
+     "file": "Ladybug-2.glb",
+     "triangles": 1122,
+     "bytes": 25152,
+     "size": [
+      0.833,
+      0.391,
+      0.875
+     ]
+    }
+   ]
+  },
+  {
+   "id": "MockerSwallowtailButterfly",
+   "name": "Mocker Swallowtail Butterfly",
+   "category": "Insects",
+   "sourceGroup": "FlyingInsects",
+   "tags": [
+    "africa",
+    "butterfly",
+    "flying",
+    "pollinator"
+   ],
+   "variants": [
+    {
+     "file": "MockerSwallowtailButterfly.glb",
+     "triangles": 1124,
+     "bytes": 30816,
+     "size": [
+      0.953,
+      0.108,
+      0.773
+     ]
+    }
+   ]
+  },
+  {
+   "id": "MonarchButterfly",
+   "name": "Monarch Butterfly",
+   "category": "Insects",
+   "sourceGroup": "FlyingInsects",
+   "tags": [
+    "butterfly",
+    "flying",
+    "north america",
+    "pollinator"
+   ],
+   "variants": [
+    {
+     "file": "MonarchButterfly.glb",
+     "triangles": 918,
+     "bytes": 25324,
+     "size": [
+      0.951,
+      0.083,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Mosquito",
+   "name": "Mosquito",
+   "category": "Insects",
+   "sourceGroup": "FlyingInsects",
+   "tags": [
+    "flying",
+    "pest",
+    "wetland"
+   ],
+   "variants": [
+    {
+     "file": "Mosquito.glb",
+     "triangles": 746,
+     "bytes": 17428,
+     "size": [
+      0.255,
+      0.079,
+      0.337
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Moth",
+   "name": "Moth",
+   "category": "Insects",
+   "sourceGroup": "FlyingInsects",
+   "tags": [
+    "flying",
+    "nocturnal"
+   ],
+   "variants": [
+    {
+     "file": "Moth.glb",
+     "triangles": 894,
+     "bytes": 23408,
+     "size": [
+      0.442,
+      0.111,
+      0.364
+     ]
+    }
+   ]
+  },
+  {
+   "id": "PrayingMantis",
+   "name": "Praying Mantis",
+   "category": "Insects",
+   "sourceGroup": "Insects",
+   "tags": [
+    "garden",
+    "predator"
+   ],
+   "variants": [
+    {
+     "file": "PrayingMantis.glb",
+     "triangles": 872,
+     "bytes": 17628,
+     "size": [
+      0.501,
+      0.364,
+      0.741
+     ]
+    }
+   ]
+  },
+  {
+   "id": "SpruceBeetle",
+   "name": "Spruce Beetle",
+   "category": "Insects",
+   "sourceGroup": "Insects",
+   "tags": [
+    "beetle",
+    "forest",
+    "pest"
+   ],
+   "variants": [
+    {
+     "file": "SpruceBeetle.glb",
+     "triangles": 800,
+     "bytes": 20908,
+     "size": [
+      0.619,
+      0.317,
+      0.88
+     ]
+    }
+   ]
+  },
+  {
+   "id": "StagBeetle",
+   "name": "Stag Beetle",
+   "category": "Insects",
+   "sourceGroup": "Insects",
+   "tags": [
+    "beetle",
+    "forest"
+   ],
+   "variants": [
+    {
+     "file": "StagBeetle.glb",
+     "triangles": 868,
+     "bytes": 25988,
+     "size": [
+      1.646,
+      0.575,
+      2.82
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BlackWidow",
+   "name": "Black Widow",
+   "category": "Arachnids",
+   "sourceGroup": "Arachnids",
+   "tags": [
+    "predator",
+    "spider",
+    "venomous"
+   ],
+   "variants": [
+    {
+     "file": "BlackWidow.glb",
+     "triangles": 716,
+     "bytes": 13516,
+     "size": [
+      1.296,
+      0.452,
+      1.571
+     ]
+    }
+   ]
+  },
+  {
+   "id": "DeathStalkerScorpion",
+   "name": "Deathstalker Scorpion",
+   "category": "Arachnids",
+   "sourceGroup": "Arachnids",
+   "tags": [
+    "desert",
+    "predator",
+    "scorpion",
+    "venomous"
+   ],
+   "variants": [
+    {
+     "file": "DeathStalkerScorpion.glb",
+     "triangles": 980,
+     "bytes": 19572,
+     "size": [
+      0.606,
+      0.432,
+      0.737
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EmperorScorpion",
+   "name": "Emperor Scorpion",
+   "category": "Arachnids",
+   "sourceGroup": "Arachnids",
+   "tags": [
+    "africa",
+    "jungle",
+    "predator",
+    "scorpion"
+   ],
+   "variants": [
+    {
+     "file": "EmperorScorpion.glb",
+     "triangles": 1160,
+     "bytes": 23576,
+     "size": [
+      1.179,
+      0.84,
+      1.354
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Tarantula",
+   "name": "Tarantula",
+   "category": "Arachnids",
+   "sourceGroup": "Arachnids",
+   "tags": [
+    "predator",
+    "spider"
+   ],
+   "variants": [
+    {
+     "file": "Tarantula.glb",
+     "triangles": 1298,
+     "bytes": 28844,
+     "size": [
+      1.753,
+      0.502,
+      1.835
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Centipede",
+   "name": "Centipede",
+   "category": "Other invertebrates",
+   "sourceGroup": "Insects",
+   "tags": [
+    "myriapod",
+    "predator",
+    "venomous"
+   ],
+   "variants": [
+    {
+     "file": "Centipede.glb",
+     "triangles": 3662,
+     "bytes": 87416,
+     "size": [
+      0.524,
+      0.169,
+      2.732
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Earthworm",
+   "name": "Earthworm",
+   "category": "Other invertebrates",
+   "sourceGroup": "Insects",
+   "tags": [
+    "garden",
+    "worm"
+   ],
+   "variants": [
+    {
+     "file": "Earthworm.glb",
+     "triangles": 608,
+     "bytes": 11620,
+     "size": [
+      0.153,
+      0.143,
+      2.787
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Millipede",
+   "name": "Millipede",
+   "category": "Other invertebrates",
+   "sourceGroup": "Insects",
+   "tags": [
+    "forest",
+    "myriapod"
+   ],
+   "variants": [
+    {
+     "file": "Millipede.glb",
+     "triangles": 2988,
+     "bytes": 68380,
+     "size": [
+      0.29,
+      0.255,
+      4.186
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Snail",
+   "name": "Snail",
+   "category": "Other invertebrates",
+   "sourceGroup": "Insects",
+   "tags": [
+    "garden",
+    "mollusc"
+   ],
+   "variants": [
+    {
+     "file": "Snail.glb",
+     "triangles": 421,
+     "bytes": 9092,
+     "size": [
+      0.336,
+      0.393,
+      0.747
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Batto",
+   "name": "Batto",
+   "category": "Imaginary",
+   "sourceGroup": "Imaginary",
+   "tags": [
+    "fictional",
+    "flying"
+   ],
+   "variants": [
+    {
+     "file": "Batto.glb",
+     "triangles": 726,
+     "bytes": 15116,
+     "size": [
+      1.441,
+      0.132,
+      0.447
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Curow",
+   "name": "Curow",
+   "category": "Imaginary",
+   "sourceGroup": "Imaginary",
+   "tags": [
+    "fictional",
+    "flying"
+   ],
+   "variants": [
+    {
+     "file": "Curow.glb",
+     "triangles": 1432,
+     "bytes": 25192,
+     "size": [
+      2.32,
+      0.408,
+      1.148
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Entraine",
+   "name": "Entraine",
+   "category": "Imaginary",
+   "sourceGroup": "Imaginary",
+   "tags": [
+    "fictional"
+   ],
+   "variants": [
+    {
+     "file": "Entraine.glb",
+     "triangles": 1666,
+     "bytes": 34792,
+     "size": [
+      0.496,
+      2.215,
+      1.572
+     ]
+    }
+   ]
+  },
+  {
+   "id": "MidnightDeer",
+   "name": "Midnight Deer",
+   "category": "Imaginary",
+   "sourceGroup": "Imaginary",
+   "tags": [
+    "antlered",
+    "deer",
+    "fictional",
+    "has variants"
+   ],
+   "variants": [
+    {
+     "file": "MidnightDeer-1.glb",
+     "triangles": 1482,
+     "bytes": 32048,
+     "size": [
+      0.696,
+      2.206,
+      1.843
+     ]
+    },
+    {
+     "file": "MidnightDeer-2.glb",
+     "triangles": 1036,
+     "bytes": 20828,
+     "size": [
+      0.317,
+      1.597,
+      1.657
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Unicorn",
+   "name": "Unicorn",
+   "category": "Imaginary",
+   "sourceGroup": "Imaginary",
+   "tags": [
+    "equine",
+    "fictional",
+    "horned",
+    "mythical"
+   ],
+   "variants": [
+    {
+     "file": "Unicorn.glb",
+     "triangles": 1302,
+     "bytes": 27224,
+     "size": [
+      0.561,
+      2.036,
+      2.191
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BlackFeather",
+   "name": "Black Feather",
+   "category": "Parts & remains",
+   "sourceGroup": "AnimalParts",
+   "tags": [
+    "feather",
+    "has variants"
+   ],
+   "variants": [
+    {
+     "file": "BlackFeather-1.glb",
+     "triangles": 863,
+     "bytes": 18884,
+     "size": [
+      0.505,
+      0.245,
+      2.032
+     ]
+    },
+    {
+     "file": "BlackFeather-2.glb",
+     "triangles": 851,
+     "bytes": 18532,
+     "size": [
+      0.473,
+      0.315,
+      2.032
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BrokenBrain",
+   "name": "Broken Brain",
+   "category": "Parts & remains",
+   "sourceGroup": "AnimalParts",
+   "tags": [
+    "anatomy",
+    "organ"
+   ],
+   "variants": [
+    {
+     "file": "BrokenBrain.glb",
+     "triangles": 5114,
+     "bytes": 138376,
+     "size": [
+      1.249,
+      1.166,
+      1.628
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EyeBall",
+   "name": "Eyeball",
+   "category": "Parts & remains",
+   "sourceGroup": "AnimalParts",
+   "tags": [
+    "anatomy",
+    "has variants",
+    "organ",
+    "transparent parts"
+   ],
+   "variants": [
+    {
+     "file": "EyeBall-1.glb",
+     "triangles": 882,
+     "bytes": 16668,
+     "size": [
+      0.655,
+      0.645,
+      0.666
+     ]
+    },
+    {
+     "file": "EyeBall-2.glb",
+     "triangles": 846,
+     "bytes": 16088,
+     "size": [
+      0.655,
+      0.645,
+      0.666
+     ]
+    },
+    {
+     "file": "EyeBall-3.glb",
+     "triangles": 882,
+     "bytes": 16664,
+     "size": [
+      0.655,
+      0.645,
+      0.666
+     ]
+    }
+   ]
+  },
+  {
+   "id": "RedBloodCell",
+   "name": "Red Blood Cell",
+   "category": "Parts & remains",
+   "sourceGroup": "AnimalParts",
+   "tags": [
+    "anatomy",
+    "microscopic"
+   ],
+   "variants": [
+    {
+     "file": "RedBloodCell.glb",
+     "triangles": 448,
+     "bytes": 8432,
+     "size": [
+      1.863,
+      0.568,
+      1.863
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Skeleton",
+   "name": "Skeleton",
+   "category": "Parts & remains",
+   "sourceGroup": "AnimalParts",
+   "tags": [
+    "anatomy",
+    "bone",
+    "has variants"
+   ],
+   "variants": [
+    {
+     "file": "Skeleton-1.glb",
+     "triangles": 3588,
+     "bytes": 68696,
+     "size": [
+      0.172,
+      0.2,
+      0.247
+     ]
+    },
+    {
+     "file": "Skeleton-2.glb",
+     "triangles": 262,
+     "bytes": 5448,
+     "size": [
+      0.168,
+      0.052,
+      0.33
+     ]
+    },
+    {
+     "file": "Skeleton-3.glb",
+     "triangles": 962,
+     "bytes": 16696,
+     "size": [
+      0.127,
+      0.193,
+      0.231
+     ]
+    },
+    {
+     "file": "Skeleton-4.glb",
+     "triangles": 214,
+     "bytes": 4684,
+     "size": [
+      0.094,
+      0.038,
+      0.266
+     ]
+    },
+    {
+     "file": "Skeleton-5.glb",
+     "triangles": 236,
+     "bytes": 5036,
+     "size": [
+      0.115,
+      0.039,
+      0.265
+     ]
+    },
+    {
+     "file": "Skeleton-6.glb",
+     "triangles": 262,
+     "bytes": 5452,
+     "size": [
+      0.168,
+      0.051,
+      0.331
+     ]
+    },
+    {
+     "file": "Skeleton-7.glb",
+     "triangles": 962,
+     "bytes": 16696,
+     "size": [
+      0.146,
+      0.193,
+      0.227
+     ]
+    },
+    {
+     "file": "Skeleton-8.glb",
+     "triangles": 744,
+     "bytes": 13528,
+     "size": [
+      0.118,
+      0.096,
+      0.299
+     ]
+    },
+    {
+     "file": "Skeleton-9.glb",
+     "triangles": 494,
+     "bytes": 9244,
+     "size": [
+      0.088,
+      0.091,
+      0.472
+     ]
+    },
+    {
+     "file": "Skeleton-10.glb",
+     "triangles": 510,
+     "bytes": 9424,
+     "size": [
+      0.119,
+      0.09,
+      0.485
+     ]
+    },
+    {
+     "file": "Skeleton-11.glb",
+     "triangles": 744,
+     "bytes": 13532,
+     "size": [
+      0.118,
+      0.096,
+      0.299
+     ]
+    },
+    {
+     "file": "Skeleton-12.glb",
+     "triangles": 324,
+     "bytes": 6484,
+     "size": [
+      0.091,
+      0.081,
+      0.453
+     ]
+    },
+    {
+     "file": "Skeleton-13.glb",
+     "triangles": 170,
+     "bytes": 3980,
+     "size": [
+      0.048,
+      0.036,
+      0.438
+     ]
+    },
+    {
+     "file": "Skeleton-14.glb",
+     "triangles": 510,
+     "bytes": 9424,
+     "size": [
+      0.131,
+      0.073,
+      0.485
+     ]
+    },
+    {
+     "file": "Skeleton-15.glb",
+     "triangles": 628,
+     "bytes": 11632,
+     "size": [
+      0.146,
+      0.038,
+      0.219
+     ]
+    },
+    {
+     "file": "Skeleton-16.glb",
+     "triangles": 2260,
+     "bytes": 53488,
+     "size": [
+      0.088,
+      0.141,
+      0.635
+     ]
+    },
+    {
+     "file": "Skeleton-17.glb",
+     "triangles": 2514,
+     "bytes": 43516,
+     "size": [
+      0.322,
+      0.237,
+      0.389
+     ]
+    },
+    {
+     "file": "Skeleton-18.glb",
+     "triangles": 4006,
+     "bytes": 64852,
+     "size": [
+      0.297,
+      0.162,
+      0.241
+     ]
+    },
+    {
+     "file": "Skeleton-19.glb",
+     "triangles": 3588,
+     "bytes": 68720,
+     "size": [
+      0.172,
+      0.192,
+      0.245
+     ]
+    },
+    {
+     "file": "Skeleton-20.glb",
+     "triangles": 2870,
+     "bytes": 56032,
+     "size": [
+      0.172,
+      0.181,
+      0.218
+     ]
+    },
+    {
+     "file": "Skeleton-21.glb",
+     "triangles": 718,
+     "bytes": 13936,
+     "size": [
+      0.132,
+      0.079,
+      0.114
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Tooth",
+   "name": "Tooth",
+   "category": "Parts & remains",
+   "sourceGroup": "AnimalParts",
+   "tags": [
+    "anatomy",
+    "bone",
+    "has variants"
+   ],
+   "variants": [
+    {
+     "file": "Tooth-1.glb",
+     "triangles": 460,
+     "bytes": 9676,
+     "size": [
+      0.396,
+      0.275,
+      0.511
+     ]
+    },
+    {
+     "file": "Tooth-2.glb",
+     "triangles": 134,
+     "bytes": 3672,
+     "size": [
+      0.106,
+      0.118,
+      0.354
+     ]
+    },
+    {
+     "file": "Tooth-3.glb",
+     "triangles": 152,
+     "bytes": 4140,
+     "size": [
+      0.277,
+      0.298,
+      0.838
+     ]
+    },
+    {
+     "file": "Tooth-4.glb",
+     "triangles": 240,
+     "bytes": 5932,
+     "size": [
+      0.249,
+      0.078,
+      0.416
+     ]
+    },
+    {
+     "file": "Tooth-5.glb",
+     "triangles": 306,
+     "bytes": 7868,
+     "size": [
+      0.144,
+      0.086,
+      0.41
+     ]
+    },
+    {
+     "file": "Tooth-6.glb",
+     "triangles": 800,
+     "bytes": 15612,
+     "size": [
+      0.386,
+      0.356,
+      0.579
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Turd",
+   "name": "Turd",
+   "category": "Parts & remains",
+   "sourceGroup": "AnimalParts",
+   "tags": [
+    "remains"
+   ],
+   "variants": [
+    {
+     "file": "Turd.glb",
+     "triangles": 864,
+     "bytes": 15072,
+     "size": [
+      0.544,
+      0.316,
+      0.477
+     ]
+    }
+   ]
+  },
+  {
+   "id": "WhiteFeather",
+   "name": "White Feather",
+   "category": "Parts & remains",
+   "sourceGroup": "AnimalParts",
+   "tags": [
+    "feather",
+    "has variants"
+   ],
+   "variants": [
+    {
+     "file": "WhiteFeather-1.glb",
+     "triangles": 518,
+     "bytes": 11820,
+     "size": [
+      0.603,
+      0.295,
+      1.646
+     ]
+    },
+    {
+     "file": "WhiteFeather-2.glb",
+     "triangles": 518,
+     "bytes": 11820,
+     "size": [
+      0.3,
+      0.162,
+      0.792
+     ]
+    }
+   ]
+  }
+ ]
+}
