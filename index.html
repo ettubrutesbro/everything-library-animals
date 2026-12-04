@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Everything Library – Animals</title>
+<title>Everything Library</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='7' fill='%231f6f5c'/%3E%3C/svg%3E">
-<meta name="description" content="Searchable 3D viewer for the animal models in David OReilly's Everything Library.">
+<meta name="description" content="Searchable 3D viewer for the models in David OReilly's Everything Library.">
 <style>
   :root {
     color-scheme: light dark;
@@ -79,11 +79,7 @@
   .chip[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); }
   .chip[aria-pressed="true"] small { color: inherit; opacity: .75; }
   .chip:hover { border-color: var(--muted); }
-  #tags { max-height: 62px; overflow: hidden; }
-  #tags.open { max-height: none; }
-  .tagbar { display: flex; gap: 8px; align-items: flex-start; }
-  .tagbar #tags { flex: 1; }
-  .link { background: none; border: 0; padding: 4px 2px; color: var(--accent); font-size: 13px; white-space: nowrap; margin-top: 10px; }
+  .link { background: none; border: 0; padding: 4px 2px; color: var(--accent); font-size: 13px; white-space: nowrap; }
   .link:hover { text-decoration: underline; }
 
   main { padding: 18px 20px 60px; transition: padding-right .2s; }
@@ -151,10 +147,10 @@
 
 <header>
   <div class="top">
-    <h1>Everything Library <span>Animals</span></h1>
+    <h1>Everything Library <span>models</span></h1>
     <label class="search">
       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-      <input id="q" type="search" placeholder="Search name, category or tag  ( / )" autocomplete="off" aria-label="Search models">
+      <input id="q" type="search" placeholder="Search by name  ( / )" autocomplete="off" aria-label="Search models">
     </label>
     <select id="sort" aria-label="Sort">
       <option value="category">Sort: category</option>
@@ -164,11 +160,6 @@
     <span class="count" id="count" aria-live="polite"></span>
   </div>
   <div class="chips" id="cats" role="group" aria-label="Category"></div>
-  <div class="tagbar">
-    <div class="chips" id="tags" role="group" aria-label="Tags"></div>
-    <button class="link" id="moreTags" type="button">All tags</button>
-    <button class="link" id="clear" type="button" hidden>Clear</button>
-  </div>
 </header>
 
 <main>
@@ -177,10 +168,9 @@
 </main>
 
 <footer>
-  Models by <a href="https://davidoreilly.itch.io/everything-library-animals">David OReilly</a>,
-  from <em>Everything Library 01 – Animals</em>, licensed
+  Models by <a href="http://davidoreilly.com/library">David OReilly</a>,
+  from the <em>Everything Library</em> packs, licensed
   <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
-  Categories and tags were added for this viewer and are not part of the original pack.
 </footer>
 
 <aside id="panel" aria-label="Model details" aria-hidden="true">
@@ -205,8 +195,6 @@
       <h3>Variants</h3>
       <div class="chips" id="dVars"></div>
     </div>
-    <h3>Tags</h3>
-    <div class="chips" id="dTags"></div>
     <h3>Mesh</h3>
     <dl>
       <dt>Triangles</dt><dd id="dTris"></dd>
@@ -232,9 +220,14 @@ const el = (tag, props = {}, ...kids) => {
 const { categories, models } = await (await fetch('models.json')).json();
 for (const m of models) {
   m.tris = Math.max(...m.variants.map((v) => v.triangles));
-  m.hay = [m.name, m.id, m.category, ...m.tags].join(' ').toLowerCase();
+  m.hay = [m.name, m.category, m.group].join(' ').toLowerCase();
 }
 const byId = new Map(models.map((m) => [m.id, m]));
+// Accept links from before the other packs were added, e.g. #Elephant.
+const resolve = (hash) => {
+  const id = decodeURIComponent(hash.replace(/^#/, ''));
+  return byId.has(id) ? id : models.find((m) => m.id.endsWith('/' + id))?.id;
+};
 
 // ── Loading ───────────────────────────────────────────────────────────────
 const loader = new GLTFLoader();
@@ -356,12 +349,11 @@ for (const m of models) {
 }
 
 // ── Filtering ─────────────────────────────────────────────────────────────
-const state = { q: '', cat: null, tags: new Set(), sort: 'category' };
+const state = { q: '', cat: null, sort: 'category' };
 let visible = [];
 
-const matches = (m, { skipCat = false, skipTag = null } = {}) => {
+const matches = (m, { skipCat = false } = {}) => {
   if (!skipCat && state.cat && m.category !== state.cat) return false;
-  for (const tag of state.tags) if (tag !== skipTag && !m.tags.includes(tag)) return false;
   return state.q.split(/\s+/).every((w) => m.hay.includes(w));
 };
 
@@ -383,42 +375,24 @@ function render() {
   grid.replaceChildren(...visible.map((m) => cards.get(m.id).node));
   $('empty').hidden = visible.length > 0 || !thumbGL;
   $('count').textContent = `${visible.length} of ${models.length}`;
-  $('clear').hidden = !(state.q || state.cat || state.tags.size);
 
-  // Category chips count what each would show given the search and tags.
+  // Category chips count what each would show given the search.
   const pool = models.filter((m) => matches(m, { skipCat: true }));
   $('cats').replaceChildren(
     chip('All', pool.length, !state.cat, () => { state.cat = null; render(); }),
     ...categories.map((c) => chip(c, pool.filter((m) => m.category === c).length, state.cat === c,
       () => { state.cat = state.cat === c ? null : c; render(); })));
 
-  // Tag chips: selected first, then by how many visible models carry them.
-  const counts = new Map();
-  for (const m of visible) for (const tag of m.tags) counts.set(tag, (counts.get(tag) ?? 0) + 1);
-  for (const tag of state.tags) if (!counts.has(tag)) counts.set(tag, 0);
-  const ordered = [...counts].sort((a, b) =>
-    state.tags.has(b[0]) - state.tags.has(a[0]) || b[1] - a[1] || a[0].localeCompare(b[0]));
-  $('tags').replaceChildren(...ordered.map(([tag, n]) =>
-    chip(tag, n, state.tags.has(tag), () => toggleTag(tag))));
 }
 
-function toggleTag(tag) {
-  state.tags.has(tag) ? state.tags.delete(tag) : state.tags.add(tag);
-  render();
-}
 function clearFilters() {
-  state.q = ''; state.cat = null; state.tags.clear(); $('q').value = '';
+  state.q = ''; state.cat = null; $('q').value = '';
   render();
 }
 
 $('q').addEventListener('input', (e) => { state.q = e.target.value.trim().toLowerCase(); render(); });
 $('sort').addEventListener('change', (e) => { state.sort = e.target.value; render(); });
-$('clear').addEventListener('click', clearFilters);
 $('clear2').addEventListener('click', clearFilters);
-$('moreTags').addEventListener('click', () => {
-  const open = $('tags').classList.toggle('open');
-  $('moreTags').textContent = open ? 'Fewer tags' : 'All tags';
-});
 
 // ── Detail panel ──────────────────────────────────────────────────────────
 const stage = $('stage');
@@ -479,7 +453,7 @@ async function showVariant(i) {
   const v = m.variants[i];
   $('dTris').textContent = v.triangles.toLocaleString();
   $('dSize').textContent = v.size.map((n) => n.toFixed(2)).join(' × ') + ' m';
-  $('dFile').textContent = `${v.file} (${(v.bytes / 1024).toFixed(0)} KB)`;
+  $('dFile').textContent = `${v.file.split('/').pop()} (${(v.bytes / 1024).toFixed(0)} KB)`;
   $('dDl').href = 'models/' + v.file;
   for (const [j, b] of [...$('dVars').children].entries()) b.setAttribute('aria-pressed', j === i);
   const obj = (await load(v.file)).clone();
@@ -500,12 +474,7 @@ function open(id, { updateHash = true } = {}) {
   document.body.classList.add('open');
   $('panel').setAttribute('aria-hidden', 'false');
   $('dName').textContent = m.name;
-  $('dCat').textContent = m.category;
-  $('dTags').replaceChildren(...m.tags.map((tag) => {
-    const b = el('button', { className: 'chip', type: 'button', textContent: tag, title: `Filter by “${tag}”` });
-    b.addEventListener('click', () => { if (!state.tags.has(tag)) toggleTag(tag); });
-    return b;
-  }));
+  $('dCat').textContent = m.group === m.category ? m.category : `${m.category} · ${m.group}`;
   $('dVarWrap').hidden = m.variants.length < 2;
   $('dVars').replaceChildren(...m.variants.map((_, i) => {
     const b = el('button', { className: 'chip', type: 'button', textContent: i + 1 });
@@ -549,12 +518,12 @@ addEventListener('keydown', (e) => {
   else if (!typing && e.key === 'ArrowLeft') step(-1);
 });
 addEventListener('hashchange', () => {
-  const id = decodeURIComponent(location.hash.slice(1));
+  const id = resolve(location.hash);
   id ? open(id, { updateHash: false }) : close();
 });
 
 render();
-if (location.hash) open(decodeURIComponent(location.hash.slice(1)), { updateHash: false });
+if (location.hash) open(resolve(location.hash), { updateHash: false });
 </script>
 </body>
 </html>

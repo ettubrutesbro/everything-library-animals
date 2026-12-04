@@ -1,5 +1,5 @@
-// Splits source/EverythingLibrary_Animals_001.fbx into one GLB per model variant
-// (models/*.glb) and writes models.json, the tagged manifest the viewer reads.
+// Splits each Everything Library FBX in source/ into one GLB per model variant
+// (models/<category>/*.glb) and writes models.json, the manifest the viewer reads.
 //
 //   cd tools && npm install && npm run build
 
@@ -11,12 +11,19 @@ import { FBXLoader } from 'three/examples/jsm/loaders/FBXLoader.js';
 import { Document, Logger, NodeIO } from '@gltf-transform/core';
 import { KHRMeshQuantization, KHRMaterialsUnlit } from '@gltf-transform/extensions';
 import { weld, quantize, prune } from '@gltf-transform/functions';
-import { TAGS, CATEGORY_ORDER } from './tags.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const SRC = path.join(ROOT, 'source', 'EverythingLibrary_Animals_001.fbx');
 const OUT_DIR = path.join(ROOT, 'models');
 const SCALE = 0.01; // FBX units are centimetres; glTF wants metres.
+
+// One category per pack, in display order.
+const PACKS = [
+  { category: 'Animals', fbx: 'EverythingLibrary_Animals_001.fbx' },
+  { category: 'Buildings', fbx: 'EverythingLibrary_Buildings_001.fbx' },
+  { category: 'Consumables', fbx: 'EverythingLibrary_Consumables_002.fbx' },
+  { category: 'Furnishings', fbx: 'EverythingLibrary_Furnishings_001.fbx' },
+  { category: 'Geology', fbx: 'EverythingLibrary_Geology_001.fbx' },
+];
 
 // FBXLoader touches a few browser globals even when there are no textures.
 globalThis.self = globalThis;
@@ -26,26 +33,24 @@ globalThis.document = {
 };
 
 // How each FBX material slot should look. The FBX material colours are
-// placeholders; the real colour lives in the vertex colours.
+// placeholders; the real colour lives in the vertex colours. Anything not
+// listed is drawn as a plain matte surface.
 const MATERIALS = {
-  Mat_Standard: {},
-  Default_Material: {},
-  Mat_Swim: {},
   Mat_Flying: { doubleSided: true },
   Mat_DblSided: { doubleSided: true },
+  Mat_Plant: { doubleSided: true },
+  Mat_SwimTransp: { doubleSided: true },
   Mat_Light: { unlit: true },
+  Mat_ScreenFX: { unlit: true },
+  Mat_Refl: { roughness: 0.3 },
+  Mat_ReflWindow: { roughness: 0.2 },
+  Mat_Crystal: { roughness: 0.2 },
+  Mat_CrystalTransp: { roughness: 0.2, doubleSided: true, alpha: 0.6 },
   Mat_Transp: { doubleSided: true, alpha: 0.55 },
   Mat_ParticleTransp: { doubleSided: true, alpha: 0.35 },
   Mat_FlyingInsectWings: { doubleSided: true, alpha: 0.55 },
-  Mat_SwimTransp: { doubleSided: true },
+  Mat_WaterFountain: { doubleSided: true, alpha: 0.6, roughness: 0.2 },
 };
-
-const buf = fs.readFileSync(SRC);
-const fbx = new FBXLoader().parse(
-  buf.buffer.slice(buf.byteOffset, buf.byteOffset + buf.byteLength),
-  '',
-);
-fbx.updateMatrixWorld(true);
 
 const meshesUnder = (obj) => {
   const out = [];
@@ -55,6 +60,9 @@ const meshesUnder = (obj) => {
 
 const displayName = (id) =>
   id.replace(/([a-z])([A-Z])/g, '$1 $2').replace(/([A-Z])([A-Z][a-z])/g, '$1 $2');
+
+const isAlt = (o) => /^alt\d*$/i.test(o.name);
+const altNumber = (o) => Number(o.name.slice(3)) || 0;
 
 // Bakes a mesh's world transform into plain arrays.
 function bake(mesh) {
@@ -105,50 +113,41 @@ async function writeGlb(file, parts) {
   }
   const size = box.getSize(new THREE.Vector3());
 
+  const name = path.basename(file, '.glb');
   const doc = new Document();
   doc.setLogger(new Logger(Logger.Verbosity.WARN));
   doc.createExtension(KHRMeshQuantization).setRequired(true);
   const buffer = doc.createBuffer();
-  const scene = doc.createScene(path.basename(file, '.glb'));
+  const scene = doc.createScene(name);
   const materials = new Map();
-  const materialFor = (name) => {
-    if (materials.has(name)) return materials.get(name);
-    const spec = MATERIALS[name] ?? {};
+  const materialFor = (matName) => {
+    if (materials.has(matName)) return materials.get(matName);
+    const spec = MATERIALS[matName] ?? {};
     const m = doc
-      .createMaterial(name.replace(/^Mat_/, ''))
-      .setRoughnessFactor(1)
+      .createMaterial(matName.replace(/^Mat_/, ''))
+      .setRoughnessFactor(spec.roughness ?? 1)
       .setMetallicFactor(0)
       .setDoubleSided(Boolean(spec.doubleSided));
     if (spec.alpha) m.setAlphaMode('BLEND').setBaseColorFactor([1, 1, 1, spec.alpha]);
     if (spec.unlit) {
       m.setExtension('KHR_materials_unlit', doc.createExtension(KHRMaterialsUnlit).createUnlit());
     }
-    materials.set(name, m);
+    materials.set(matName, m);
     return m;
   };
 
-  const mesh = doc.createMesh(path.basename(file, '.glb'));
+  const accessor = (array) => doc.createAccessor().setType('VEC3').setArray(array).setBuffer(buffer);
+  const mesh = doc.createMesh(name);
   for (const p of parts) {
     const prim = doc
       .createPrimitive()
       .setMaterial(materialFor(p.material))
-      .setAttribute(
-        'POSITION',
-        doc.createAccessor().setType('VEC3').setArray(p.position).setBuffer(buffer),
-      )
-      .setAttribute(
-        'COLOR_0',
-        doc.createAccessor().setType('VEC3').setArray(p.color).setBuffer(buffer),
-      );
-    if (p.normal) {
-      prim.setAttribute(
-        'NORMAL',
-        doc.createAccessor().setType('VEC3').setArray(p.normal).setBuffer(buffer),
-      );
-    }
+      .setAttribute('POSITION', accessor(p.position))
+      .setAttribute('COLOR_0', accessor(p.color));
+    if (p.normal) prim.setAttribute('NORMAL', accessor(p.normal));
     mesh.addPrimitive(prim);
   }
-  scene.addChild(doc.createNode(path.basename(file, '.glb')).setMesh(mesh));
+  scene.addChild(doc.createNode(name).setMesh(mesh));
 
   await doc.transform(
     weld(),
@@ -159,68 +158,85 @@ async function writeGlb(file, parts) {
   const glb = await io.writeBinary(doc);
   fs.writeFileSync(file, glb);
 
-  const triangles = parts.reduce((n, p) => n + p.count / 3, 0);
   return {
-    triangles,
+    triangles: parts.reduce((n, p) => n + p.count / 3, 0),
     bytes: glb.byteLength,
     size: size.toArray().map((n) => +n.toFixed(3)),
   };
 }
 
 fs.rmSync(OUT_DIR, { recursive: true, force: true });
-fs.mkdirSync(OUT_DIR, { recursive: true });
 
 const manifest = [];
-const untagged = [];
-for (const group of fbx.children) {
-  for (const node of group.children) {
-    const id = node.name;
-    const meta = TAGS[id];
-    if (!meta) untagged.push(`${group.name}/${id}`);
+const notes = [];
+for (const { category, fbx: fbxFile } of PACKS) {
+  const dir = category.toLowerCase();
+  fs.mkdirSync(path.join(OUT_DIR, dir), { recursive: true });
+  const buf = fs.readFileSync(path.join(ROOT, 'source', fbxFile));
+  const fbx = new FBXLoader().parse(
+    buf.buffer.slice(buf.byteOffset, buf.byteOffset + buf.byteLength),
+    '',
+  );
+  fbx.updateMatrixWorld(true);
 
-    const alts = node.children
-      .filter((c) => /^alt\d+$/.test(c.name))
-      .sort((a, b) => Number(a.name.slice(3)) - Number(b.name.slice(3)));
-    const variantRoots = alts.length ? alts : [node];
+  const seen = new Set();
+  const models = [];
+  for (const group of fbx.children) {
+    for (const node of group.children) {
+      const name = node.name;
+      if (seen.has(name)) {
+        notes.push(`duplicate name skipped: ${category}/${name}`);
+        continue;
+      }
+      seen.add(name);
 
-    const variants = [];
-    for (const [i, root] of variantRoots.entries()) {
-      const file = variantRoots.length > 1 ? `${id}-${i + 1}.glb` : `${id}.glb`;
-      const parts = meshesUnder(root).map(bake);
-      const stats = await writeGlb(path.join(OUT_DIR, file), parts);
-      const materials = [...new Set(parts.map((p) => p.material))];
-      variants.push({ file, ...stats, materials });
+      // Children called alt1, alt2… are interchangeable variants. Anything
+      // else alongside them is a part shared by every variant.
+      const alts = node.children.filter(isAlt).sort((a, b) => altNumber(a) - altNumber(b));
+      let variantMeshes;
+      if (alts.length) {
+        const shared = [
+          ...(node.isMesh ? [node] : []),
+          ...node.children.filter((c) => !isAlt(c)).flatMap(meshesUnder),
+        ];
+        if (shared.length) notes.push(`shared parts in every variant: ${category}/${name}`);
+        variantMeshes = alts.map((a) => [...meshesUnder(a), ...shared]);
+      } else {
+        variantMeshes = [meshesUnder(node)];
+      }
+      variantMeshes = variantMeshes.filter((m) => m.length);
+      if (!variantMeshes.length) {
+        notes.push(`no geometry, skipped: ${category}/${name}`);
+        continue;
+      }
+
+      const variants = [];
+      for (const [i, meshes] of variantMeshes.entries()) {
+        const file = `${dir}/${name}${variantMeshes.length > 1 ? `-${i + 1}` : ''}.glb`;
+        const stats = await writeGlb(path.join(OUT_DIR, file), meshes.map(bake));
+        variants.push({ file, ...stats });
+      }
+      models.push({
+        id: `${dir}/${name}`,
+        name: displayName(name),
+        category,
+        group: displayName(group.name),
+        variants,
+      });
     }
-
-    const tags = new Set(meta?.tags ?? []);
-    if (variants.length > 1) tags.add('has variants');
-    if (variants.some((v) => v.materials.some((m) => MATERIALS[m]?.alpha))) {
-      tags.add('transparent parts');
-    }
-    manifest.push({
-      id,
-      name: meta?.name ?? displayName(id),
-      category: meta?.category ?? 'Uncategorised',
-      sourceGroup: group.name,
-      tags: [...tags].sort(),
-      variants: variants.map(({ materials, ...v }) => v),
-    });
   }
+  models.sort((a, b) => a.name.localeCompare(b.name));
+  manifest.push(...models);
+  const files = models.flatMap((m) => m.variants);
+  const mb = files.reduce((n, v) => n + v.bytes, 0) / 1e6;
+  console.log(`${category}: ${models.length} models, ${files.length} files, ${mb.toFixed(1)} MB`);
 }
 
-manifest.sort(
-  (a, b) =>
-    CATEGORY_ORDER.indexOf(a.category) - CATEGORY_ORDER.indexOf(b.category) ||
-    a.name.localeCompare(b.name),
-);
 fs.writeFileSync(
   path.join(ROOT, 'models.json'),
-  JSON.stringify({ categories: CATEGORY_ORDER, models: manifest }, null, 1) + '\n',
+  JSON.stringify({ categories: PACKS.map((p) => p.category), models: manifest }, null, 1) + '\n',
 );
-
-const files = manifest.flatMap((m) => m.variants);
-const totalMb = files.reduce((n, v) => n + v.bytes, 0) / 1e6;
-console.log(`${manifest.length} models, ${files.length} GLB files, ${totalMb.toFixed(1)} MB`);
-const unused = Object.keys(TAGS).filter((k) => !manifest.some((m) => m.id === k));
-if (untagged.length) console.log('UNTAGGED:', untagged.join(', '));
-if (unused.length) console.log('TAGS WITHOUT A MODEL:', unused.join(', '));
+const all = manifest.flatMap((m) => m.variants);
+const totalMb = all.reduce((n, v) => n + v.bytes, 0) / 1e6;
+console.log(`Total: ${manifest.length} models, ${all.length} files, ${totalMb.toFixed(1)} MB`);
+if (notes.length) console.log(notes.join('\n'));
